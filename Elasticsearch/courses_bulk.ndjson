@@ -1,0 +1,200 @@
+{"index":{"_id":"1"}}
+{"Id":1,"Title":"Introduction to Programming","Description":"Catalog course in Computer Science with lectures, applied work, and assessed learning outcomes.","Price":4500,"DepartmentId":1,"IsActive":true}
+{"index":{"_id":"2"}}
+{"Id":2,"Title":"Object-Oriented Programming","Description":"Catalog course in Computer Science with lectures, applied work, and assessed learning outcomes.","Price":1825,"DepartmentId":1,"IsActive":false}
+{"index":{"_id":"3"}}
+{"Id":3,"Title":"Data Structures","Description":"Catalog course in Computer Science with lectures, applied work, and assessed learning outcomes.","Price":1800,"DepartmentId":1,"IsActive":false}
+{"index":{"_id":"4"}}
+{"Id":4,"Title":"Algorithms and Complexity","Description":"Catalog course in Computer Science with lectures, applied work, and assessed learning outcomes.","Price":1900,"DepartmentId":1,"IsActive":false}
+{"index":{"_id":"5"}}
+{"Id":5,"Title":"SQL Fundamentals","Description":"Catalog course in Computer Science with lectures, applied work, and assessed learning outcomes.","Price":1450,"DepartmentId":1,"IsActive":false}
+{"index":{"_id":"6"}}
+{"Id":6,"Title":"Web Application Development","Description":"Catalog course in Computer Science with lectures, applied work, and assessed learning outcomes.","Price":675,"DepartmentId":1,"IsActive":false}
+{"index":{"_id":"7"}}
+{"Id":7,"Title":"Operating Systems","Description":"Catalog course in Computer Science with lectures, applied work, and assessed learning outcomes.","Price":1350,"DepartmentId":1,"IsActive":true}
+{"index":{"_id":"8"}}
+{"Id":8,"Title":"Computer Networks","Description":"Catalog course in Computer Science with lectures, applied work, and assessed learning outcomes.","Price":1475,"DepartmentId":1,"IsActive":true}
+{"index":{"_id":"9"}}
+{"Id":9,"Title":"Software Architecture","Description":"Catalog course in Computer Science with lectures, applied work, and assessed learning outcomes.","Price":1500,"DepartmentId":1,"IsActive":true}
+{"index":{"_id":"10"}}
+{"Id":10,"Title":"Advanced SQL and Query Tuning","Description":"Catalog course in Computer Science with lectures, applied work, and assessed learning outcomes.","Price":1925,"DepartmentId":1,"IsActive":true}
+{"index":{"_id":"11"}}
+{"Id":11,"Title":"Artificial Intelligence","Description":"Catalog course in Computer Science with lectures, applied work, and assessed learning outcomes.","Price":1400,"DepartmentId":1,"IsActive":true}
+{"index":{"_id":"12"}}
+{"Id":12,"Title":"Graduation Project","Description":"Catalog course in Computer Science with lectures, applied work, and assessed learning outcomes.","Price":1250,"DepartmentId":1,"IsActive":true}
+{"index":{"_id":"13"}}
+{"Id":13,"Title":"Introduction to Information Systems","Description":"Catalog course in Information Systems with lectures, applied work, and assessed learning outcomes.","Price":1250,"DepartmentId":2,"IsActive":true}
+{"index":{"_id":"14"}}
+{"Id":14,"Title":"Business Process Management","Description":"Catalog course in Information Systems with lectures, applied work, and assessed learning outcomes.","Price":1875,"DepartmentId":2,"IsActive":true}
+{"index":{"_id":"15"}}
+{"Id":15,"Title":"Systems Analysis and Design","Description":"Catalog course in Information Systems with lectures, applied work, and assessed learning outcomes.","Price":1100,"DepartmentId":2,"IsActive":true}
+{"index":{"_id":"16"}}
+{"Id":16,"Title":"Enterprise Resource Planning","Description":"Catalog course in Information Systems with lectures, applied work, and assessed learning outcomes.","Price":1125,"DepartmentId":2,"IsActive":true}
+{"index":{"_id":"17"}}
+{"Id":17,"Title":"Database Management","Description":"Catalog course in Information Systems with lectures, applied work, and assessed learning outcomes.","Price":2075,"DepartmentId":2,"IsActive":true}
+{"index":{"_id":"18"}}
+{"Id":18,"Title":"Business Intelligence","Description":"Catalog course in Information Systems with lectures, applied work, and assessed learning outcomes.","Price":1000,"DepartmentId":2,"IsActive":true}
+{"index":{"_id":"19"}}
+{"Id":19,"Title":"IT Service Management","Description":"Catalog course in Information Systems with lectures, applied work, and assessed learning outcomes.","Price":1825,"DepartmentId":2,"IsActive":true}
+{"index":{"_id":"20"}}
+{"Id":20,"Title":"Enterprise Architecture","Description":"Catalog course in Information Systems with lectures, applied work, and assessed learning outcomes.","Price":1925,"DepartmentId":2,"IsActive":true}
+{"index":{"_id":"21"}}
+{"Id":21,"Title":"Digital Transformation","Description":"Catalog course in Information Systems with lectures, applied work, and assessed learning outcomes.","Price":1075,"DepartmentId":2,"IsActive":true}
+{"index":{"_id":"22"}}
+{"Id":22,"Title":"Information Systems Strategy","Description":"Catalog course in Information Systems with lectures, applied work, and assessed learning outcomes.","Price":2000,"DepartmentId":2,"IsActive":true}
+{"index":{"_id":"23"}}
+{"Id":23,"Title":"Technology Governance","Description":"Catalog course in Information Systems with lectures, applied work, and assessed learning outcomes.","Price":1800,"DepartmentId":2,"IsActive":true}
+{"index":{"_id":"24"}}
+{"Id":24,"Title":"Industry Capstone","Description":"Catalog course in Information Systems with lectures, applied work, and assessed learning outcomes.","Price":1150,"DepartmentId":2,"IsActive":true}
+{"index":{"_id":"25"}}
+{"Id":25,"Title":"Probability and Statistics","Description":"Catalog course in Data Science with lectures, applied work, and assessed learning outcomes.","Price":1225,"DepartmentId":3,"IsActive":true}
+{"index":{"_id":"26"}}
+{"Id":26,"Title":"Python for Data Analysis","Description":"Catalog course in Data Science with lectures, applied work, and assessed learning outcomes.","Price":2075,"DepartmentId":3,"IsActive":true}
+{"index":{"_id":"27"}}
+{"Id":27,"Title":"Data Wrangling","Description":"Catalog course in Data Science with lectures, applied work, and assessed learning outcomes.","Price":1150,"DepartmentId":3,"IsActive":true}
+{"index":{"_id":"28"}}
+{"Id":28,"Title":"Statistical Modeling","Description":"Catalog course in Data Science with lectures, applied work, and assessed learning outcomes.","Price":1400,"DepartmentId":3,"IsActive":true}
+{"index":{"_id":"29"}}
+{"Id":29,"Title":"Machine Learning","Description":"Catalog course in Data Science with lectures, applied work, and assessed learning outcomes.","Price":1525,"DepartmentId":3,"IsActive":true}
+{"index":{"_id":"30"}}
+{"Id":30,"Title":"Data Visualization","Description":"Catalog course in Data Science with lectures, applied work, and assessed learning outcomes.","Price":1125,"DepartmentId":3,"IsActive":true}
+{"index":{"_id":"31"}}
+{"Id":31,"Title":"Data Engineering","Description":"Catalog course in Data Science with lectures, applied work, and assessed learning outcomes.","Price":1700,"DepartmentId":3,"IsActive":true}
+{"index":{"_id":"32"}}
+{"Id":32,"Title":"Time Series Analysis","Description":"Catalog course in Data Science with lectures, applied work, and assessed learning outcomes.","Price":1575,"DepartmentId":3,"IsActive":true}
+{"index":{"_id":"33"}}
+{"Id":33,"Title":"Natural Language Processing","Description":"Catalog course in Data Science with lectures, applied work, and assessed learning outcomes.","Price":1825,"DepartmentId":3,"IsActive":true}
+{"index":{"_id":"34"}}
+{"Id":34,"Title":"Big Data Analytics","Description":"Catalog course in Data Science with lectures, applied work, and assessed learning outcomes.","Price":1850,"DepartmentId":3,"IsActive":true}
+{"index":{"_id":"35"}}
+{"Id":35,"Title":"Responsible AI","Description":"Catalog course in Data Science with lectures, applied work, and assessed learning outcomes.","Price":1800,"DepartmentId":3,"IsActive":true}
+{"index":{"_id":"36"}}
+{"Id":36,"Title":"Applied Data Science Project","Description":"Catalog course in Data Science with lectures, applied work, and assessed learning outcomes.","Price":1250,"DepartmentId":3,"IsActive":true}
+{"index":{"_id":"37"}}
+{"Id":37,"Title":"Cybersecurity Foundations","Description":"Catalog course in Cybersecurity with lectures, applied work, and assessed learning outcomes.","Price":1850,"DepartmentId":4,"IsActive":true}
+{"index":{"_id":"38"}}
+{"Id":38,"Title":"Secure Programming","Description":"Catalog course in Cybersecurity with lectures, applied work, and assessed learning outcomes.","Price":1825,"DepartmentId":4,"IsActive":true}
+{"index":{"_id":"39"}}
+{"Id":39,"Title":"Network Security","Description":"Catalog course in Cybersecurity with lectures, applied work, and assessed learning outcomes.","Price":1100,"DepartmentId":4,"IsActive":true}
+{"index":{"_id":"40"}}
+{"Id":40,"Title":"Identity and Access Management","Description":"Catalog course in Cybersecurity with lectures, applied work, and assessed learning outcomes.","Price":2000,"DepartmentId":4,"IsActive":true}
+{"index":{"_id":"41"}}
+{"Id":41,"Title":"Cryptography","Description":"Catalog course in Cybersecurity with lectures, applied work, and assessed learning outcomes.","Price":1225,"DepartmentId":4,"IsActive":true}
+{"index":{"_id":"42"}}
+{"Id":42,"Title":"Linux Security Administration","Description":"Catalog course in Cybersecurity with lectures, applied work, and assessed learning outcomes.","Price":1350,"DepartmentId":4,"IsActive":true}
+{"index":{"_id":"43"}}
+{"Id":43,"Title":"Web Application Security","Description":"Catalog course in Cybersecurity with lectures, applied work, and assessed learning outcomes.","Price":1375,"DepartmentId":4,"IsActive":true}
+{"index":{"_id":"44"}}
+{"Id":44,"Title":"Digital Forensics","Description":"Catalog course in Cybersecurity with lectures, applied work, and assessed learning outcomes.","Price":1700,"DepartmentId":4,"IsActive":true}
+{"index":{"_id":"45"}}
+{"Id":45,"Title":"Incident Response","Description":"Catalog course in Cybersecurity with lectures, applied work, and assessed learning outcomes.","Price":1200,"DepartmentId":4,"IsActive":true}
+{"index":{"_id":"46"}}
+{"Id":46,"Title":"Penetration Testing","Description":"Catalog course in Cybersecurity with lectures, applied work, and assessed learning outcomes.","Price":1125,"DepartmentId":4,"IsActive":true}
+{"index":{"_id":"47"}}
+{"Id":47,"Title":"Security Governance and Risk","Description":"Catalog course in Cybersecurity with lectures, applied work, and assessed learning outcomes.","Price":1250,"DepartmentId":4,"IsActive":true}
+{"index":{"_id":"48"}}
+{"Id":48,"Title":"Cyber Defense Capstone","Description":"Catalog course in Cybersecurity with lectures, applied work, and assessed learning outcomes.","Price":1150,"DepartmentId":4,"IsActive":true}
+{"index":{"_id":"49"}}
+{"Id":49,"Title":"Principles of Management","Description":"Catalog course in Business Administration with lectures, applied work, and assessed learning outcomes.","Price":1400,"DepartmentId":5,"IsActive":true}
+{"index":{"_id":"50"}}
+{"Id":50,"Title":"Organizational Behavior","Description":"Catalog course in Business Administration with lectures, applied work, and assessed learning outcomes.","Price":1500,"DepartmentId":5,"IsActive":true}
+{"index":{"_id":"51"}}
+{"Id":51,"Title":"Business Economics","Description":"Catalog course in Business Administration with lectures, applied work, and assessed learning outcomes.","Price":2025,"DepartmentId":5,"IsActive":true}
+{"index":{"_id":"52"}}
+{"Id":52,"Title":"Operations Management","Description":"Catalog course in Business Administration with lectures, applied work, and assessed learning outcomes.","Price":1375,"DepartmentId":5,"IsActive":true}
+{"index":{"_id":"53"}}
+{"Id":53,"Title":"Marketing Management","Description":"Catalog course in Business Administration with lectures, applied work, and assessed learning outcomes.","Price":1850,"DepartmentId":5,"IsActive":true}
+{"index":{"_id":"54"}}
+{"Id":54,"Title":"Business Communication","Description":"Catalog course in Business Administration with lectures, applied work, and assessed learning outcomes.","Price":875,"DepartmentId":5,"IsActive":true}
+{"index":{"_id":"55"}}
+{"Id":55,"Title":"Human Resource Management","Description":"Catalog course in Business Administration with lectures, applied work, and assessed learning outcomes.","Price":1200,"DepartmentId":5,"IsActive":true}
+{"index":{"_id":"56"}}
+{"Id":56,"Title":"Entrepreneurship","Description":"Catalog course in Business Administration with lectures, applied work, and assessed learning outcomes.","Price":1650,"DepartmentId":5,"IsActive":true}
+{"index":{"_id":"57"}}
+{"Id":57,"Title":"Supply Chain Management","Description":"Catalog course in Business Administration with lectures, applied work, and assessed learning outcomes.","Price":1575,"DepartmentId":5,"IsActive":true}
+{"index":{"_id":"58"}}
+{"Id":58,"Title":"Strategic Management","Description":"Catalog course in Business Administration with lectures, applied work, and assessed learning outcomes.","Price":1450,"DepartmentId":5,"IsActive":true}
+{"index":{"_id":"59"}}
+{"Id":59,"Title":"International Business","Description":"Catalog course in Business Administration with lectures, applied work, and assessed learning outcomes.","Price":1675,"DepartmentId":5,"IsActive":true}
+{"index":{"_id":"60"}}
+{"Id":60,"Title":"Business Consulting Project","Description":"Catalog course in Business Administration with lectures, applied work, and assessed learning outcomes.","Price":700,"DepartmentId":5,"IsActive":true}
+{"index":{"_id":"61"}}
+{"Id":61,"Title":"Financial Accounting","Description":"Catalog course in Accounting and Finance with lectures, applied work, and assessed learning outcomes.","Price":1725,"DepartmentId":6,"IsActive":true}
+{"index":{"_id":"62"}}
+{"Id":62,"Title":"Managerial Accounting","Description":"Catalog course in Accounting and Finance with lectures, applied work, and assessed learning outcomes.","Price":1150,"DepartmentId":6,"IsActive":true}
+{"index":{"_id":"63"}}
+{"Id":63,"Title":"Intermediate Accounting","Description":"Catalog course in Accounting and Finance with lectures, applied work, and assessed learning outcomes.","Price":1750,"DepartmentId":6,"IsActive":true}
+{"index":{"_id":"64"}}
+{"Id":64,"Title":"Corporate Finance","Description":"Catalog course in Accounting and Finance with lectures, applied work, and assessed learning outcomes.","Price":1100,"DepartmentId":6,"IsActive":true}
+{"index":{"_id":"65"}}
+{"Id":65,"Title":"Cost Accounting","Description":"Catalog course in Accounting and Finance with lectures, applied work, and assessed learning outcomes.","Price":1275,"DepartmentId":6,"IsActive":true}
+{"index":{"_id":"66"}}
+{"Id":66,"Title":"Accounting Information Systems","Description":"Catalog course in Accounting and Finance with lectures, applied work, and assessed learning outcomes.","Price":950,"DepartmentId":6,"IsActive":true}
+{"index":{"_id":"67"}}
+{"Id":67,"Title":"Auditing","Description":"Catalog course in Accounting and Finance with lectures, applied work, and assessed learning outcomes.","Price":2025,"DepartmentId":6,"IsActive":true}
+{"index":{"_id":"68"}}
+{"Id":68,"Title":"Taxation","Description":"Catalog course in Accounting and Finance with lectures, applied work, and assessed learning outcomes.","Price":2075,"DepartmentId":6,"IsActive":true}
+{"index":{"_id":"69"}}
+{"Id":69,"Title":"Investment Analysis","Description":"Catalog course in Accounting and Finance with lectures, applied work, and assessed learning outcomes.","Price":1375,"DepartmentId":6,"IsActive":true}
+{"index":{"_id":"70"}}
+{"Id":70,"Title":"Financial Risk Management","Description":"Catalog course in Accounting and Finance with lectures, applied work, and assessed learning outcomes.","Price":1775,"DepartmentId":6,"IsActive":true}
+{"index":{"_id":"71"}}
+{"Id":71,"Title":"Banking Operations","Description":"Catalog course in Accounting and Finance with lectures, applied work, and assessed learning outcomes.","Price":1850,"DepartmentId":6,"IsActive":true}
+{"index":{"_id":"72"}}
+{"Id":72,"Title":"Financial Analysis Project","Description":"Catalog course in Accounting and Finance with lectures, applied work, and assessed learning outcomes.","Price":1050,"DepartmentId":6,"IsActive":true}
+{"index":{"_id":"73"}}
+{"Id":73,"Title":"Engineering Mathematics","Description":"Catalog course in Engineering with lectures, applied work, and assessed learning outcomes.","Price":1350,"DepartmentId":7,"IsActive":true}
+{"index":{"_id":"74"}}
+{"Id":74,"Title":"Electric Circuits","Description":"Catalog course in Engineering with lectures, applied work, and assessed learning outcomes.","Price":1675,"DepartmentId":7,"IsActive":true}
+{"index":{"_id":"75"}}
+{"Id":75,"Title":"Engineering Mechanics","Description":"Catalog course in Engineering with lectures, applied work, and assessed learning outcomes.","Price":1900,"DepartmentId":7,"IsActive":true}
+{"index":{"_id":"76"}}
+{"Id":76,"Title":"Digital Logic Design","Description":"Catalog course in Engineering with lectures, applied work, and assessed learning outcomes.","Price":1375,"DepartmentId":7,"IsActive":true}
+{"index":{"_id":"77"}}
+{"Id":77,"Title":"Electronics","Description":"Catalog course in Engineering with lectures, applied work, and assessed learning outcomes.","Price":1875,"DepartmentId":7,"IsActive":true}
+{"index":{"_id":"78"}}
+{"Id":78,"Title":"Engineering Drawing","Description":"Catalog course in Engineering with lectures, applied work, and assessed learning outcomes.","Price":1100,"DepartmentId":7,"IsActive":true}
+{"index":{"_id":"79"}}
+{"Id":79,"Title":"Signals and Systems","Description":"Catalog course in Engineering with lectures, applied work, and assessed learning outcomes.","Price":1400,"DepartmentId":7,"IsActive":true}
+{"index":{"_id":"80"}}
+{"Id":80,"Title":"Control Systems","Description":"Catalog course in Engineering with lectures, applied work, and assessed learning outcomes.","Price":1925,"DepartmentId":7,"IsActive":true}
+{"index":{"_id":"81"}}
+{"Id":81,"Title":"Communications Engineering","Description":"Catalog course in Engineering with lectures, applied work, and assessed learning outcomes.","Price":1800,"DepartmentId":7,"IsActive":true}
+{"index":{"_id":"82"}}
+{"Id":82,"Title":"Operations Research","Description":"Catalog course in Engineering with lectures, applied work, and assessed learning outcomes.","Price":1725,"DepartmentId":7,"IsActive":true}
+{"index":{"_id":"83"}}
+{"Id":83,"Title":"Quality Engineering","Description":"Catalog course in Engineering with lectures, applied work, and assessed learning outcomes.","Price":1525,"DepartmentId":7,"IsActive":true}
+{"index":{"_id":"84"}}
+{"Id":84,"Title":"Engineering Design Project","Description":"Catalog course in Engineering with lectures, applied work, and assessed learning outcomes.","Price":1200,"DepartmentId":7,"IsActive":true}
+{"index":{"_id":"85"}}
+{"Id":85,"Title":"Design Fundamentals","Description":"Catalog course in Digital Media with lectures, applied work, and assessed learning outcomes.","Price":1150,"DepartmentId":8,"IsActive":true}
+{"index":{"_id":"86"}}
+{"Id":86,"Title":"Typography","Description":"Catalog course in Digital Media with lectures, applied work, and assessed learning outcomes.","Price":1275,"DepartmentId":8,"IsActive":true}
+{"index":{"_id":"87"}}
+{"Id":87,"Title":"Digital Illustration","Description":"Catalog course in Digital Media with lectures, applied work, and assessed learning outcomes.","Price":1975,"DepartmentId":8,"IsActive":true}
+{"index":{"_id":"88"}}
+{"Id":88,"Title":"Photography and Composition","Description":"Catalog course in Digital Media with lectures, applied work, and assessed learning outcomes.","Price":1425,"DepartmentId":8,"IsActive":true}
+{"index":{"_id":"89"}}
+{"Id":89,"Title":"Interaction Design","Description":"Catalog course in Digital Media with lectures, applied work, and assessed learning outcomes.","Price":1175,"DepartmentId":8,"IsActive":true}
+{"index":{"_id":"90"}}
+{"Id":90,"Title":"Design Research","Description":"Catalog course in Digital Media with lectures, applied work, and assessed learning outcomes.","Price":925,"DepartmentId":8,"IsActive":true}
+{"index":{"_id":"91"}}
+{"Id":91,"Title":"Motion Graphics","Description":"Catalog course in Digital Media with lectures, applied work, and assessed learning outcomes.","Price":1850,"DepartmentId":8,"IsActive":true}
+{"index":{"_id":"92"}}
+{"Id":92,"Title":"User Interface Design","Description":"Catalog course in Digital Media with lectures, applied work, and assessed learning outcomes.","Price":1450,"DepartmentId":8,"IsActive":true}
+{"index":{"_id":"93"}}
+{"Id":93,"Title":"Information Architecture","Description":"Catalog course in Digital Media with lectures, applied work, and assessed learning outcomes.","Price":1950,"DepartmentId":8,"IsActive":true}
+{"index":{"_id":"94"}}
+{"Id":94,"Title":"Brand Identity","Description":"Catalog course in Digital Media with lectures, applied work, and assessed learning outcomes.","Price":1750,"DepartmentId":8,"IsActive":true}
+{"index":{"_id":"95"}}
+{"Id":95,"Title":"Usability Evaluation","Description":"Catalog course in Digital Media with lectures, applied work, and assessed learning outcomes.","Price":1300,"DepartmentId":8,"IsActive":true}
+{"index":{"_id":"96"}}
+{"Id":96,"Title":"Design Portfolio","Description":"Catalog course in Digital Media with lectures, applied work, and assessed learning outcomes.","Price":1225,"DepartmentId":8,"IsActive":true}
+{"index":{"_id":"97"}}
+{"Id":97,"Title":"Academic Writing","Description":"Catalog course in Languages and Communication with lectures, applied work, and assessed learning outcomes.","Price":1925,"DepartmentId":9,"IsActive":true}
+{"index":{"_id":"98"}}
+{"Id":98,"Title":"Introduction to Linguistics","Description":"Catalog course in Languages and Communication with lectures, applied work, and assessed learning outcomes.","Price":1825,"DepartmentId":9,"IsActive":true}
+{"index":{"_id":"99"}}
+{"Id":99,"Title":"Professional Communication","Description":"Catalog course in Languages and Communication with lectures, applied work, and assessed learning outcomes.","Price":2050,"DepartmentId":9,"IsActive":true}
+{"index":{"_id":"100"}}
+{"Id":100,"Title":"Grammar and Style","Description":"Catalog course in Languages and Communication with lectures, applied work, and assessed learning outcomes.","Price":1850,"DepartmentId":9,"IsActive":true}

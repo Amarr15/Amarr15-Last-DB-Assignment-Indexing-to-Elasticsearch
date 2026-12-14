@@ -1,0 +1,802 @@
+[
+    {
+        "Id":  1,
+        "Title":  "Introduction to Programming",
+        "Description":  "Catalog course in Computer Science with lectures, applied work, and assessed learning outcomes.",
+        "Price":  4500.00,
+        "DepartmentId":  1,
+        "IsActive":  true
+    },
+    {
+        "Id":  2,
+        "Title":  "Object-Oriented Programming",
+        "Description":  "Catalog course in Computer Science with lectures, applied work, and assessed learning outcomes.",
+        "Price":  1825.00,
+        "DepartmentId":  1,
+        "IsActive":  false
+    },
+    {
+        "Id":  3,
+        "Title":  "Data Structures",
+        "Description":  "Catalog course in Computer Science with lectures, applied work, and assessed learning outcomes.",
+        "Price":  1800.00,
+        "DepartmentId":  1,
+        "IsActive":  false
+    },
+    {
+        "Id":  4,
+        "Title":  "Algorithms and Complexity",
+        "Description":  "Catalog course in Computer Science with lectures, applied work, and assessed learning outcomes.",
+        "Price":  1900.00,
+        "DepartmentId":  1,
+        "IsActive":  false
+    },
+    {
+        "Id":  5,
+        "Title":  "SQL Fundamentals",
+        "Description":  "Catalog course in Computer Science with lectures, applied work, and assessed learning outcomes.",
+        "Price":  1450.00,
+        "DepartmentId":  1,
+        "IsActive":  false
+    },
+    {
+        "Id":  6,
+        "Title":  "Web Application Development",
+        "Description":  "Catalog course in Computer Science with lectures, applied work, and assessed learning outcomes.",
+        "Price":  675.00,
+        "DepartmentId":  1,
+        "IsActive":  false
+    },
+    {
+        "Id":  7,
+        "Title":  "Operating Systems",
+        "Description":  "Catalog course in Computer Science with lectures, applied work, and assessed learning outcomes.",
+        "Price":  1350.00,
+        "DepartmentId":  1,
+        "IsActive":  true
+    },
+    {
+        "Id":  8,
+        "Title":  "Computer Networks",
+        "Description":  "Catalog course in Computer Science with lectures, applied work, and assessed learning outcomes.",
+        "Price":  1475.00,
+        "DepartmentId":  1,
+        "IsActive":  true
+    },
+    {
+        "Id":  9,
+        "Title":  "Software Architecture",
+        "Description":  "Catalog course in Computer Science with lectures, applied work, and assessed learning outcomes.",
+        "Price":  1500.00,
+        "DepartmentId":  1,
+        "IsActive":  true
+    },
+    {
+        "Id":  10,
+        "Title":  "Advanced SQL and Query Tuning",
+        "Description":  "Catalog course in Computer Science with lectures, applied work, and assessed learning outcomes.",
+        "Price":  1925.00,
+        "DepartmentId":  1,
+        "IsActive":  true
+    },
+    {
+        "Id":  11,
+        "Title":  "Artificial Intelligence",
+        "Description":  "Catalog course in Computer Science with lectures, applied work, and assessed learning outcomes.",
+        "Price":  1400.00,
+        "DepartmentId":  1,
+        "IsActive":  true
+    },
+    {
+        "Id":  12,
+        "Title":  "Graduation Project",
+        "Description":  "Catalog course in Computer Science with lectures, applied work, and assessed learning outcomes.",
+        "Price":  1250.00,
+        "DepartmentId":  1,
+        "IsActive":  true
+    },
+    {
+        "Id":  13,
+        "Title":  "Introduction to Information Systems",
+        "Description":  "Catalog course in Information Systems with lectures, applied work, and assessed learning outcomes.",
+        "Price":  1250.00,
+        "DepartmentId":  2,
+        "IsActive":  true
+    },
+    {
+        "Id":  14,
+        "Title":  "Business Process Management",
+        "Description":  "Catalog course in Information Systems with lectures, applied work, and assessed learning outcomes.",
+        "Price":  1875.00,
+        "DepartmentId":  2,
+        "IsActive":  true
+    },
+    {
+        "Id":  15,
+        "Title":  "Systems Analysis and Design",
+        "Description":  "Catalog course in Information Systems with lectures, applied work, and assessed learning outcomes.",
+        "Price":  1100.00,
+        "DepartmentId":  2,
+        "IsActive":  true
+    },
+    {
+        "Id":  16,
+        "Title":  "Enterprise Resource Planning",
+        "Description":  "Catalog course in Information Systems with lectures, applied work, and assessed learning outcomes.",
+        "Price":  1125.00,
+        "DepartmentId":  2,
+        "IsActive":  true
+    },
+    {
+        "Id":  17,
+        "Title":  "Database Management",
+        "Description":  "Catalog course in Information Systems with lectures, applied work, and assessed learning outcomes.",
+        "Price":  2075.00,
+        "DepartmentId":  2,
+        "IsActive":  true
+    },
+    {
+        "Id":  18,
+        "Title":  "Business Intelligence",
+        "Description":  "Catalog course in Information Systems with lectures, applied work, and assessed learning outcomes.",
+        "Price":  1000.00,
+        "DepartmentId":  2,
+        "IsActive":  true
+    },
+    {
+        "Id":  19,
+        "Title":  "IT Service Management",
+        "Description":  "Catalog course in Information Systems with lectures, applied work, and assessed learning outcomes.",
+        "Price":  1825.00,
+        "DepartmentId":  2,
+        "IsActive":  true
+    },
+    {
+        "Id":  20,
+        "Title":  "Enterprise Architecture",
+        "Description":  "Catalog course in Information Systems with lectures, applied work, and assessed learning outcomes.",
+        "Price":  1925.00,
+        "DepartmentId":  2,
+        "IsActive":  true
+    },
+    {
+        "Id":  21,
+        "Title":  "Digital Transformation",
+        "Description":  "Catalog course in Information Systems with lectures, applied work, and assessed learning outcomes.",
+        "Price":  1075.00,
+        "DepartmentId":  2,
+        "IsActive":  true
+    },
+    {
+        "Id":  22,
+        "Title":  "Information Systems Strategy",
+        "Description":  "Catalog course in Information Systems with lectures, applied work, and assessed learning outcomes.",
+        "Price":  2000.00,
+        "DepartmentId":  2,
+        "IsActive":  true
+    },
+    {
+        "Id":  23,
+        "Title":  "Technology Governance",
+        "Description":  "Catalog course in Information Systems with lectures, applied work, and assessed learning outcomes.",
+        "Price":  1800.00,
+        "DepartmentId":  2,
+        "IsActive":  true
+    },
+    {
+        "Id":  24,
+        "Title":  "Industry Capstone",
+        "Description":  "Catalog course in Information Systems with lectures, applied work, and assessed learning outcomes.",
+        "Price":  1150.00,
+        "DepartmentId":  2,
+        "IsActive":  true
+    },
+    {
+        "Id":  25,
+        "Title":  "Probability and Statistics",
+        "Description":  "Catalog course in Data Science with lectures, applied work, and assessed learning outcomes.",
+        "Price":  1225.00,
+        "DepartmentId":  3,
+        "IsActive":  true
+    },
+    {
+        "Id":  26,
+        "Title":  "Python for Data Analysis",
+        "Description":  "Catalog course in Data Science with lectures, applied work, and assessed learning outcomes.",
+        "Price":  2075.00,
+        "DepartmentId":  3,
+        "IsActive":  true
+    },
+    {
+        "Id":  27,
+        "Title":  "Data Wrangling",
+        "Description":  "Catalog course in Data Science with lectures, applied work, and assessed learning outcomes.",
+        "Price":  1150.00,
+        "DepartmentId":  3,
+        "IsActive":  true
+    },
+    {
+        "Id":  28,
+        "Title":  "Statistical Modeling",
+        "Description":  "Catalog course in Data Science with lectures, applied work, and assessed learning outcomes.",
+        "Price":  1400.00,
+        "DepartmentId":  3,
+        "IsActive":  true
+    },
+    {
+        "Id":  29,
+        "Title":  "Machine Learning",
+        "Description":  "Catalog course in Data Science with lectures, applied work, and assessed learning outcomes.",
+        "Price":  1525.00,
+        "DepartmentId":  3,
+        "IsActive":  true
+    },
+    {
+        "Id":  30,
+        "Title":  "Data Visualization",
+        "Description":  "Catalog course in Data Science with lectures, applied work, and assessed learning outcomes.",
+        "Price":  1125.00,
+        "DepartmentId":  3,
+        "IsActive":  true
+    },
+    {
+        "Id":  31,
+        "Title":  "Data Engineering",
+        "Description":  "Catalog course in Data Science with lectures, applied work, and assessed learning outcomes.",
+        "Price":  1700.00,
+        "DepartmentId":  3,
+        "IsActive":  true
+    },
+    {
+        "Id":  32,
+        "Title":  "Time Series Analysis",
+        "Description":  "Catalog course in Data Science with lectures, applied work, and assessed learning outcomes.",
+        "Price":  1575.00,
+        "DepartmentId":  3,
+        "IsActive":  true
+    },
+    {
+        "Id":  33,
+        "Title":  "Natural Language Processing",
+        "Description":  "Catalog course in Data Science with lectures, applied work, and assessed learning outcomes.",
+        "Price":  1825.00,
+        "DepartmentId":  3,
+        "IsActive":  true
+    },
+    {
+        "Id":  34,
+        "Title":  "Big Data Analytics",
+        "Description":  "Catalog course in Data Science with lectures, applied work, and assessed learning outcomes.",
+        "Price":  1850.00,
+        "DepartmentId":  3,
+        "IsActive":  true
+    },
+    {
+        "Id":  35,
+        "Title":  "Responsible AI",
+        "Description":  "Catalog course in Data Science with lectures, applied work, and assessed learning outcomes.",
+        "Price":  1800.00,
+        "DepartmentId":  3,
+        "IsActive":  true
+    },
+    {
+        "Id":  36,
+        "Title":  "Applied Data Science Project",
+        "Description":  "Catalog course in Data Science with lectures, applied work, and assessed learning outcomes.",
+        "Price":  1250.00,
+        "DepartmentId":  3,
+        "IsActive":  true
+    },
+    {
+        "Id":  37,
+        "Title":  "Cybersecurity Foundations",
+        "Description":  "Catalog course in Cybersecurity with lectures, applied work, and assessed learning outcomes.",
+        "Price":  1850.00,
+        "DepartmentId":  4,
+        "IsActive":  true
+    },
+    {
+        "Id":  38,
+        "Title":  "Secure Programming",
+        "Description":  "Catalog course in Cybersecurity with lectures, applied work, and assessed learning outcomes.",
+        "Price":  1825.00,
+        "DepartmentId":  4,
+        "IsActive":  true
+    },
+    {
+        "Id":  39,
+        "Title":  "Network Security",
+        "Description":  "Catalog course in Cybersecurity with lectures, applied work, and assessed learning outcomes.",
+        "Price":  1100.00,
+        "DepartmentId":  4,
+        "IsActive":  true
+    },
+    {
+        "Id":  40,
+        "Title":  "Identity and Access Management",
+        "Description":  "Catalog course in Cybersecurity with lectures, applied work, and assessed learning outcomes.",
+        "Price":  2000.00,
+        "DepartmentId":  4,
+        "IsActive":  true
+    },
+    {
+        "Id":  41,
+        "Title":  "Cryptography",
+        "Description":  "Catalog course in Cybersecurity with lectures, applied work, and assessed learning outcomes.",
+        "Price":  1225.00,
+        "DepartmentId":  4,
+        "IsActive":  true
+    },
+    {
+        "Id":  42,
+        "Title":  "Linux Security Administration",
+        "Description":  "Catalog course in Cybersecurity with lectures, applied work, and assessed learning outcomes.",
+        "Price":  1350.00,
+        "DepartmentId":  4,
+        "IsActive":  true
+    },
+    {
+        "Id":  43,
+        "Title":  "Web Application Security",
+        "Description":  "Catalog course in Cybersecurity with lectures, applied work, and assessed learning outcomes.",
+        "Price":  1375.00,
+        "DepartmentId":  4,
+        "IsActive":  true
+    },
+    {
+        "Id":  44,
+        "Title":  "Digital Forensics",
+        "Description":  "Catalog course in Cybersecurity with lectures, applied work, and assessed learning outcomes.",
+        "Price":  1700.00,
+        "DepartmentId":  4,
+        "IsActive":  true
+    },
+    {
+        "Id":  45,
+        "Title":  "Incident Response",
+        "Description":  "Catalog course in Cybersecurity with lectures, applied work, and assessed learning outcomes.",
+        "Price":  1200.00,
+        "DepartmentId":  4,
+        "IsActive":  true
+    },
+    {
+        "Id":  46,
+        "Title":  "Penetration Testing",
+        "Description":  "Catalog course in Cybersecurity with lectures, applied work, and assessed learning outcomes.",
+        "Price":  1125.00,
+        "DepartmentId":  4,
+        "IsActive":  true
+    },
+    {
+        "Id":  47,
+        "Title":  "Security Governance and Risk",
+        "Description":  "Catalog course in Cybersecurity with lectures, applied work, and assessed learning outcomes.",
+        "Price":  1250.00,
+        "DepartmentId":  4,
+        "IsActive":  true
+    },
+    {
+        "Id":  48,
+        "Title":  "Cyber Defense Capstone",
+        "Description":  "Catalog course in Cybersecurity with lectures, applied work, and assessed learning outcomes.",
+        "Price":  1150.00,
+        "DepartmentId":  4,
+        "IsActive":  true
+    },
+    {
+        "Id":  49,
+        "Title":  "Principles of Management",
+        "Description":  "Catalog course in Business Administration with lectures, applied work, and assessed learning outcomes.",
+        "Price":  1400.00,
+        "DepartmentId":  5,
+        "IsActive":  true
+    },
+    {
+        "Id":  50,
+        "Title":  "Organizational Behavior",
+        "Description":  "Catalog course in Business Administration with lectures, applied work, and assessed learning outcomes.",
+        "Price":  1500.00,
+        "DepartmentId":  5,
+        "IsActive":  true
+    },
+    {
+        "Id":  51,
+        "Title":  "Business Economics",
+        "Description":  "Catalog course in Business Administration with lectures, applied work, and assessed learning outcomes.",
+        "Price":  2025.00,
+        "DepartmentId":  5,
+        "IsActive":  true
+    },
+    {
+        "Id":  52,
+        "Title":  "Operations Management",
+        "Description":  "Catalog course in Business Administration with lectures, applied work, and assessed learning outcomes.",
+        "Price":  1375.00,
+        "DepartmentId":  5,
+        "IsActive":  true
+    },
+    {
+        "Id":  53,
+        "Title":  "Marketing Management",
+        "Description":  "Catalog course in Business Administration with lectures, applied work, and assessed learning outcomes.",
+        "Price":  1850.00,
+        "DepartmentId":  5,
+        "IsActive":  true
+    },
+    {
+        "Id":  54,
+        "Title":  "Business Communication",
+        "Description":  "Catalog course in Business Administration with lectures, applied work, and assessed learning outcomes.",
+        "Price":  875.00,
+        "DepartmentId":  5,
+        "IsActive":  true
+    },
+    {
+        "Id":  55,
+        "Title":  "Human Resource Management",
+        "Description":  "Catalog course in Business Administration with lectures, applied work, and assessed learning outcomes.",
+        "Price":  1200.00,
+        "DepartmentId":  5,
+        "IsActive":  true
+    },
+    {
+        "Id":  56,
+        "Title":  "Entrepreneurship",
+        "Description":  "Catalog course in Business Administration with lectures, applied work, and assessed learning outcomes.",
+        "Price":  1650.00,
+        "DepartmentId":  5,
+        "IsActive":  true
+    },
+    {
+        "Id":  57,
+        "Title":  "Supply Chain Management",
+        "Description":  "Catalog course in Business Administration with lectures, applied work, and assessed learning outcomes.",
+        "Price":  1575.00,
+        "DepartmentId":  5,
+        "IsActive":  true
+    },
+    {
+        "Id":  58,
+        "Title":  "Strategic Management",
+        "Description":  "Catalog course in Business Administration with lectures, applied work, and assessed learning outcomes.",
+        "Price":  1450.00,
+        "DepartmentId":  5,
+        "IsActive":  true
+    },
+    {
+        "Id":  59,
+        "Title":  "International Business",
+        "Description":  "Catalog course in Business Administration with lectures, applied work, and assessed learning outcomes.",
+        "Price":  1675.00,
+        "DepartmentId":  5,
+        "IsActive":  true
+    },
+    {
+        "Id":  60,
+        "Title":  "Business Consulting Project",
+        "Description":  "Catalog course in Business Administration with lectures, applied work, and assessed learning outcomes.",
+        "Price":  700.00,
+        "DepartmentId":  5,
+        "IsActive":  true
+    },
+    {
+        "Id":  61,
+        "Title":  "Financial Accounting",
+        "Description":  "Catalog course in Accounting and Finance with lectures, applied work, and assessed learning outcomes.",
+        "Price":  1725.00,
+        "DepartmentId":  6,
+        "IsActive":  true
+    },
+    {
+        "Id":  62,
+        "Title":  "Managerial Accounting",
+        "Description":  "Catalog course in Accounting and Finance with lectures, applied work, and assessed learning outcomes.",
+        "Price":  1150.00,
+        "DepartmentId":  6,
+        "IsActive":  true
+    },
+    {
+        "Id":  63,
+        "Title":  "Intermediate Accounting",
+        "Description":  "Catalog course in Accounting and Finance with lectures, applied work, and assessed learning outcomes.",
+        "Price":  1750.00,
+        "DepartmentId":  6,
+        "IsActive":  true
+    },
+    {
+        "Id":  64,
+        "Title":  "Corporate Finance",
+        "Description":  "Catalog course in Accounting and Finance with lectures, applied work, and assessed learning outcomes.",
+        "Price":  1100.00,
+        "DepartmentId":  6,
+        "IsActive":  true
+    },
+    {
+        "Id":  65,
+        "Title":  "Cost Accounting",
+        "Description":  "Catalog course in Accounting and Finance with lectures, applied work, and assessed learning outcomes.",
+        "Price":  1275.00,
+        "DepartmentId":  6,
+        "IsActive":  true
+    },
+    {
+        "Id":  66,
+        "Title":  "Accounting Information Systems",
+        "Description":  "Catalog course in Accounting and Finance with lectures, applied work, and assessed learning outcomes.",
+        "Price":  950.00,
+        "DepartmentId":  6,
+        "IsActive":  true
+    },
+    {
+        "Id":  67,
+        "Title":  "Auditing",
+        "Description":  "Catalog course in Accounting and Finance with lectures, applied work, and assessed learning outcomes.",
+        "Price":  2025.00,
+        "DepartmentId":  6,
+        "IsActive":  true
+    },
+    {
+        "Id":  68,
+        "Title":  "Taxation",
+        "Description":  "Catalog course in Accounting and Finance with lectures, applied work, and assessed learning outcomes.",
+        "Price":  2075.00,
+        "DepartmentId":  6,
+        "IsActive":  true
+    },
+    {
+        "Id":  69,
+        "Title":  "Investment Analysis",
+        "Description":  "Catalog course in Accounting and Finance with lectures, applied work, and assessed learning outcomes.",
+        "Price":  1375.00,
+        "DepartmentId":  6,
+        "IsActive":  true
+    },
+    {
+        "Id":  70,
+        "Title":  "Financial Risk Management",
+        "Description":  "Catalog course in Accounting and Finance with lectures, applied work, and assessed learning outcomes.",
+        "Price":  1775.00,
+        "DepartmentId":  6,
+        "IsActive":  true
+    },
+    {
+        "Id":  71,
+        "Title":  "Banking Operations",
+        "Description":  "Catalog course in Accounting and Finance with lectures, applied work, and assessed learning outcomes.",
+        "Price":  1850.00,
+        "DepartmentId":  6,
+        "IsActive":  true
+    },
+    {
+        "Id":  72,
+        "Title":  "Financial Analysis Project",
+        "Description":  "Catalog course in Accounting and Finance with lectures, applied work, and assessed learning outcomes.",
+        "Price":  1050.00,
+        "DepartmentId":  6,
+        "IsActive":  true
+    },
+    {
+        "Id":  73,
+        "Title":  "Engineering Mathematics",
+        "Description":  "Catalog course in Engineering with lectures, applied work, and assessed learning outcomes.",
+        "Price":  1350.00,
+        "DepartmentId":  7,
+        "IsActive":  true
+    },
+    {
+        "Id":  74,
+        "Title":  "Electric Circuits",
+        "Description":  "Catalog course in Engineering with lectures, applied work, and assessed learning outcomes.",
+        "Price":  1675.00,
+        "DepartmentId":  7,
+        "IsActive":  true
+    },
+    {
+        "Id":  75,
+        "Title":  "Engineering Mechanics",
+        "Description":  "Catalog course in Engineering with lectures, applied work, and assessed learning outcomes.",
+        "Price":  1900.00,
+        "DepartmentId":  7,
+        "IsActive":  true
+    },
+    {
+        "Id":  76,
+        "Title":  "Digital Logic Design",
+        "Description":  "Catalog course in Engineering with lectures, applied work, and assessed learning outcomes.",
+        "Price":  1375.00,
+        "DepartmentId":  7,
+        "IsActive":  true
+    },
+    {
+        "Id":  77,
+        "Title":  "Electronics",
+        "Description":  "Catalog course in Engineering with lectures, applied work, and assessed learning outcomes.",
+        "Price":  1875.00,
+        "DepartmentId":  7,
+        "IsActive":  true
+    },
+    {
+        "Id":  78,
+        "Title":  "Engineering Drawing",
+        "Description":  "Catalog course in Engineering with lectures, applied work, and assessed learning outcomes.",
+        "Price":  1100.00,
+        "DepartmentId":  7,
+        "IsActive":  true
+    },
+    {
+        "Id":  79,
+        "Title":  "Signals and Systems",
+        "Description":  "Catalog course in Engineering with lectures, applied work, and assessed learning outcomes.",
+        "Price":  1400.00,
+        "DepartmentId":  7,
+        "IsActive":  true
+    },
+    {
+        "Id":  80,
+        "Title":  "Control Systems",
+        "Description":  "Catalog course in Engineering with lectures, applied work, and assessed learning outcomes.",
+        "Price":  1925.00,
+        "DepartmentId":  7,
+        "IsActive":  true
+    },
+    {
+        "Id":  81,
+        "Title":  "Communications Engineering",
+        "Description":  "Catalog course in Engineering with lectures, applied work, and assessed learning outcomes.",
+        "Price":  1800.00,
+        "DepartmentId":  7,
+        "IsActive":  true
+    },
+    {
+        "Id":  82,
+        "Title":  "Operations Research",
+        "Description":  "Catalog course in Engineering with lectures, applied work, and assessed learning outcomes.",
+        "Price":  1725.00,
+        "DepartmentId":  7,
+        "IsActive":  true
+    },
+    {
+        "Id":  83,
+        "Title":  "Quality Engineering",
+        "Description":  "Catalog course in Engineering with lectures, applied work, and assessed learning outcomes.",
+        "Price":  1525.00,
+        "DepartmentId":  7,
+        "IsActive":  true
+    },
+    {
+        "Id":  84,
+        "Title":  "Engineering Design Project",
+        "Description":  "Catalog course in Engineering with lectures, applied work, and assessed learning outcomes.",
+        "Price":  1200.00,
+        "DepartmentId":  7,
+        "IsActive":  true
+    },
+    {
+        "Id":  85,
+        "Title":  "Design Fundamentals",
+        "Description":  "Catalog course in Digital Media with lectures, applied work, and assessed learning outcomes.",
+        "Price":  1150.00,
+        "DepartmentId":  8,
+        "IsActive":  true
+    },
+    {
+        "Id":  86,
+        "Title":  "Typography",
+        "Description":  "Catalog course in Digital Media with lectures, applied work, and assessed learning outcomes.",
+        "Price":  1275.00,
+        "DepartmentId":  8,
+        "IsActive":  true
+    },
+    {
+        "Id":  87,
+        "Title":  "Digital Illustration",
+        "Description":  "Catalog course in Digital Media with lectures, applied work, and assessed learning outcomes.",
+        "Price":  1975.00,
+        "DepartmentId":  8,
+        "IsActive":  true
+    },
+    {
+        "Id":  88,
+        "Title":  "Photography and Composition",
+        "Description":  "Catalog course in Digital Media with lectures, applied work, and assessed learning outcomes.",
+        "Price":  1425.00,
+        "DepartmentId":  8,
+        "IsActive":  true
+    },
+    {
+        "Id":  89,
+        "Title":  "Interaction Design",
+        "Description":  "Catalog course in Digital Media with lectures, applied work, and assessed learning outcomes.",
+        "Price":  1175.00,
+        "DepartmentId":  8,
+        "IsActive":  true
+    },
+    {
+        "Id":  90,
+        "Title":  "Design Research",
+        "Description":  "Catalog course in Digital Media with lectures, applied work, and assessed learning outcomes.",
+        "Price":  925.00,
+        "DepartmentId":  8,
+        "IsActive":  true
+    },
+    {
+        "Id":  91,
+        "Title":  "Motion Graphics",
+        "Description":  "Catalog course in Digital Media with lectures, applied work, and assessed learning outcomes.",
+        "Price":  1850.00,
+        "DepartmentId":  8,
+        "IsActive":  true
+    },
+    {
+        "Id":  92,
+        "Title":  "User Interface Design",
+        "Description":  "Catalog course in Digital Media with lectures, applied work, and assessed learning outcomes.",
+        "Price":  1450.00,
+        "DepartmentId":  8,
+        "IsActive":  true
+    },
+    {
+        "Id":  93,
+        "Title":  "Information Architecture",
+        "Description":  "Catalog course in Digital Media with lectures, applied work, and assessed learning outcomes.",
+        "Price":  1950.00,
+        "DepartmentId":  8,
+        "IsActive":  true
+    },
+    {
+        "Id":  94,
+        "Title":  "Brand Identity",
+        "Description":  "Catalog course in Digital Media with lectures, applied work, and assessed learning outcomes.",
+        "Price":  1750.00,
+        "DepartmentId":  8,
+        "IsActive":  true
+    },
+    {
+        "Id":  95,
+        "Title":  "Usability Evaluation",
+        "Description":  "Catalog course in Digital Media with lectures, applied work, and assessed learning outcomes.",
+        "Price":  1300.00,
+        "DepartmentId":  8,
+        "IsActive":  true
+    },
+    {
+        "Id":  96,
+        "Title":  "Design Portfolio",
+        "Description":  "Catalog course in Digital Media with lectures, applied work, and assessed learning outcomes.",
+        "Price":  1225.00,
+        "DepartmentId":  8,
+        "IsActive":  true
+    },
+    {
+        "Id":  97,
+        "Title":  "Academic Writing",
+        "Description":  "Catalog course in Languages and Communication with lectures, applied work, and assessed learning outcomes.",
+        "Price":  1925.00,
+        "DepartmentId":  9,
+        "IsActive":  true
+    },
+    {
+        "Id":  98,
+        "Title":  "Introduction to Linguistics",
+        "Description":  "Catalog course in Languages and Communication with lectures, applied work, and assessed learning outcomes.",
+        "Price":  1825.00,
+        "DepartmentId":  9,
+        "IsActive":  true
+    },
+    {
+        "Id":  99,
+        "Title":  "Professional Communication",
+        "Description":  "Catalog course in Languages and Communication with lectures, applied work, and assessed learning outcomes.",
+        "Price":  2050.00,
+        "DepartmentId":  9,
+        "IsActive":  true
+    },
+    {
+        "Id":  100,
+        "Title":  "Grammar and Style",
+        "Description":  "Catalog course in Languages and Communication with lectures, applied work, and assessed learning outcomes.",
+        "Price":  1850.00,
+        "DepartmentId":  9,
+        "IsActive":  true
+    }
+]
